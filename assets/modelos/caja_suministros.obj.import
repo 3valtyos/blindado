@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b2s1bcl3rnhp4"
+path="res://.godot/imported/caja_suministros.obj-9afb55780caeeb2ae872d9556c010143.mesh"
+
+[deps]
+
+files=["res://.godot/imported/caja_suministros.obj-9afb55780caeeb2ae872d9556c010143.mesh"]
+
+source_file="res://assets/modelos/caja_suministros.obj"
+dest_files=["res://.godot/imported/caja_suministros.obj-9afb55780caeeb2ae872d9556c010143.mesh", "res://.godot/imported/caja_suministros.obj-9afb55780caeeb2ae872d9556c010143.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

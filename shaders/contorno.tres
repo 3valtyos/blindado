@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://cw0txwiu43sep"]
+
+[ext_resource type="Shader" path="res://shaders/contorno.gdshader" id="1"]
+
+[resource]
+render_priority = -1
+shader = ExtResource("1")
+shader_parameter/color = Color(0.082, 0.075, 0.106, 1)
+shader_parameter/grosor_pixeles = 2.0
+shader_parameter/tramado = false

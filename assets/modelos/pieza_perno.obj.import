@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://h2q28gkdmwiq"
+path="res://.godot/imported/pieza_perno.obj-987c34e52b1ebe260003cf8f5fc1103f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pieza_perno.obj-987c34e52b1ebe260003cf8f5fc1103f.mesh"]
+
+source_file="res://assets/modelos/pieza_perno.obj"
+dest_files=["res://.godot/imported/pieza_perno.obj-987c34e52b1ebe260003cf8f5fc1103f.mesh", "res://.godot/imported/pieza_perno.obj-987c34e52b1ebe260003cf8f5fc1103f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

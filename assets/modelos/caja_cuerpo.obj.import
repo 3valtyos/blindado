@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bow20bg4ga4j5"
+path="res://.godot/imported/caja_cuerpo.obj-3fb86ae1cc7b0206c6a6feb0f8e7030a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/caja_cuerpo.obj-3fb86ae1cc7b0206c6a6feb0f8e7030a.mesh"]
+
+source_file="res://assets/modelos/caja_cuerpo.obj"
+dest_files=["res://.godot/imported/caja_cuerpo.obj-3fb86ae1cc7b0206c6a6feb0f8e7030a.mesh", "res://.godot/imported/caja_cuerpo.obj-3fb86ae1cc7b0206c6a6feb0f8e7030a.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

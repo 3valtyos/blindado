@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d0npb3sitwff4"
+path="res://.godot/imported/estr_casco_explorador_oliva.obj-1a4ce49a61a5e9d5ae945cc2f810f12d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/estr_casco_explorador_oliva.obj-1a4ce49a61a5e9d5ae945cc2f810f12d.mesh"]
+
+source_file="res://assets/modelos/estr_casco_explorador_oliva.obj"
+dest_files=["res://.godot/imported/estr_casco_explorador_oliva.obj-1a4ce49a61a5e9d5ae945cc2f810f12d.mesh", "res://.godot/imported/estr_casco_explorador_oliva.obj-1a4ce49a61a5e9d5ae945cc2f810f12d.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://fruko8bpk78d"
+path="res://.godot/imported/caja_tapa.obj-5edea56cccb811e9a30e81eee8473ca4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/caja_tapa.obj-5edea56cccb811e9a30e81eee8473ca4.mesh"]
+
+source_file="res://assets/modelos/caja_tapa.obj"
+dest_files=["res://.godot/imported/caja_tapa.obj-5edea56cccb811e9a30e81eee8473ca4.mesh", "res://.godot/imported/caja_tapa.obj-5edea56cccb811e9a30e81eee8473ca4.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

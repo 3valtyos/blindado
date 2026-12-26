@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dpners32cxivk"
+path="res://.godot/imported/canon_grueso.obj-7a251a65fd0a203fc9c8eeb7fd91d551.mesh"
+
+[deps]
+
+files=["res://.godot/imported/canon_grueso.obj-7a251a65fd0a203fc9c8eeb7fd91d551.mesh"]
+
+source_file="res://assets/modelos/canon_grueso.obj"
+dest_files=["res://.godot/imported/canon_grueso.obj-7a251a65fd0a203fc9c8eeb7fd91d551.mesh", "res://.godot/imported/canon_grueso.obj-7a251a65fd0a203fc9c8eeb7fd91d551.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/suelo.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/oscuro = Color(0.227, 0.208, 0.259, 1)
+shader_parameter/claro = Color(0.278, 0.294, 0.333, 1)
+shader_parameter/lateral = Color(0.082, 0.075, 0.106, 1)

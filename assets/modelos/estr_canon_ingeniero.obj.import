@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://orqj7f72wd2j"
+path="res://.godot/imported/estr_canon_ingeniero.obj-a38ddf3ad1628e146da71c5d2c347def.mesh"
+
+[deps]
+
+files=["res://.godot/imported/estr_canon_ingeniero.obj-a38ddf3ad1628e146da71c5d2c347def.mesh"]
+
+source_file="res://assets/modelos/estr_canon_ingeniero.obj"
+dest_files=["res://.godot/imported/estr_canon_ingeniero.obj-a38ddf3ad1628e146da71c5d2c347def.mesh", "res://.godot/imported/estr_canon_ingeniero.obj-a38ddf3ad1628e146da71c5d2c347def.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

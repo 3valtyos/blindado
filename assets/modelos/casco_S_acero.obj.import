@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bfjw1khammyfg"
+path="res://.godot/imported/casco_S_acero.obj-15db8523e6774c32b99e4582a00b0165.mesh"
+
+[deps]
+
+files=["res://.godot/imported/casco_S_acero.obj-15db8523e6774c32b99e4582a00b0165.mesh"]
+
+source_file="res://assets/modelos/casco_S_acero.obj"
+dest_files=["res://.godot/imported/casco_S_acero.obj-15db8523e6774c32b99e4582a00b0165.mesh", "res://.godot/imported/casco_S_acero.obj-15db8523e6774c32b99e4582a00b0165.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

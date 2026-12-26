@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://w2ho8hwbxpui"
+path="res://.godot/imported/pixel.png-0ad234e4af14eed03b4a54b72ee773d0.fontdata"
+
+[deps]
+
+source_file="res://assets/fuentes/pixel.png"
+dest_files=["res://.godot/imported/pixel.png-0ad234e4af14eed03b4a54b72ee773d0.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("32-126", "161-161", "191-191", "183-183", "193-193", "201-201", "205-205", "211-211", "218-218", "209-209", "220-220", "225-225", "233-233", "237-237", "243-243", "250-250", "241-241", "252-252", "215-215", "8594-8594")
+kerning_pairs=PackedStringArray()
+columns=16
+rows=8
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=6
+descent=6
+fallbacks=[]
+compress=true
+scaling_mode=2

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dl441ax1xt3mt"
+path="res://.godot/imported/estr_canon_lanzaminas.obj-365e3fc4a2b28a94ff5d53904160d13d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/estr_canon_lanzaminas.obj-365e3fc4a2b28a94ff5d53904160d13d.mesh"]
+
+source_file="res://assets/modelos/estr_canon_lanzaminas.obj"
+dest_files=["res://.godot/imported/estr_canon_lanzaminas.obj-365e3fc4a2b28a94ff5d53904160d13d.mesh", "res://.godot/imported/estr_canon_lanzaminas.obj-365e3fc4a2b28a94ff5d53904160d13d.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

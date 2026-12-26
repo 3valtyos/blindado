@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://iqbgiscal1co"
+path="res://.godot/imported/estr_casco_medio_arena.obj-fc185aebd2b09ce440d333b1ebb9a3ef.mesh"
+
+[deps]
+
+files=["res://.godot/imported/estr_casco_medio_arena.obj-fc185aebd2b09ce440d333b1ebb9a3ef.mesh"]
+
+source_file="res://assets/modelos/estr_casco_medio_arena.obj"
+dest_files=["res://.godot/imported/estr_casco_medio_arena.obj-fc185aebd2b09ce440d333b1ebb9a3ef.mesh", "res://.godot/imported/estr_casco_medio_arena.obj-fc185aebd2b09ce440d333b1ebb9a3ef.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

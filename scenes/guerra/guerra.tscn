@@ -1,0 +1,48 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/guerra.gd" id="guerra"]
+[ext_resource type="Script" path="res://scripts/ui/hud_guerra.gd" id="hud"]
+[ext_resource type="Script" path="res://scripts/combate/arena.gd" id="arena"]
+[ext_resource type="Script" path="res://scripts/combate/camara_guerra.gd" id="camara"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.082, 0.075, 0.106, 1)
+ambient_light_source = 1
+
+[node name="Guerra" type="Node3D"]
+script = ExtResource("guerra")
+
+[node name="Entorno" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sol" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.2334, -0.8320, 0.5033, 0.0000, 0.5176, 0.8556, -0.9724, -0.1997, 0.1208, 0, 8, 0)
+shadow_enabled = true
+directional_shadow_mode = 0
+directional_shadow_max_distance = 30.0
+
+[node name="Arena" type="Node3D" parent="."]
+script = ExtResource("arena")
+
+[node name="Tanques" type="Node3D" parent="."]
+
+[node name="CamaraPivote" type="Node3D" parent="."]
+unique_name_in_owner = true
+rotation_degrees = Vector3(0, 45, 0)
+script = ExtResource("camara")
+
+[node name="Brazo" type="Node3D" parent="CamaraPivote"]
+rotation_degrees = Vector3(-35, 0, 0)
+
+[node name="Camara" type="Camera3D" parent="CamaraPivote/Brazo"]
+unique_name_in_owner = true
+position = Vector3(0, 0, 40)
+current = true
+projection = 1
+size = 13.0
+near = 0.1
+far = 120.0
+
+[node name="Hud" type="CanvasLayer" parent="."]
+script = ExtResource("hud")

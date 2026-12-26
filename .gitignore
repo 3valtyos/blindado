@@ -1,0 +1,13 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Descargas sin procesar de assets externos (quedan fuera del repo)
+/kenney_prototype-kit/
+/kenney_prototype-kit.zip
+
+# Vídeos de referencia
+*.mp4
+
+# Ejecutables exportados
+/build/

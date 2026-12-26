@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dbffdpi8hcwip"
+path="res://.godot/imported/erizo.obj-cbb437f48e0da30253f8432b7e69fc9c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/erizo.obj-cbb437f48e0da30253f8432b7e69fc9c.mesh"]
+
+source_file="res://assets/modelos/erizo.obj"
+dest_files=["res://.godot/imported/erizo.obj-cbb437f48e0da30253f8432b7e69fc9c.mesh", "res://.godot/imported/erizo.obj-cbb437f48e0da30253f8432b7e69fc9c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

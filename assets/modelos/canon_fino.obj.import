@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://fcwu0iexxdh1"
+path="res://.godot/imported/canon_fino.obj-c22fe6a1b4ad185961604d5b153b790e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/canon_fino.obj-c22fe6a1b4ad185961604d5b153b790e.mesh"]
+
+source_file="res://assets/modelos/canon_fino.obj"
+dest_files=["res://.godot/imported/canon_fino.obj-c22fe6a1b4ad185961604d5b153b790e.mesh", "res://.godot/imported/canon_fino.obj-c22fe6a1b4ad185961604d5b153b790e.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

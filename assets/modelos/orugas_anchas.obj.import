@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d3m8qfaqn0p85"
+path="res://.godot/imported/orugas_anchas.obj-774007d15f844a3eac38049fa252907c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/orugas_anchas.obj-774007d15f844a3eac38049fa252907c.mesh"]
+
+source_file="res://assets/modelos/orugas_anchas.obj"
+dest_files=["res://.godot/imported/orugas_anchas.obj-774007d15f844a3eac38049fa252907c.mesh", "res://.godot/imported/orugas_anchas.obj-774007d15f844a3eac38049fa252907c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://jkd7hog45mq6"
+path="res://.godot/imported/estr_torreta_medio_rojo.obj-476af0052d730754780904d0f219b674.mesh"
+
+[deps]
+
+files=["res://.godot/imported/estr_torreta_medio_rojo.obj-476af0052d730754780904d0f219b674.mesh"]
+
+source_file="res://assets/modelos/estr_torreta_medio_rojo.obj"
+dest_files=["res://.godot/imported/estr_torreta_medio_rojo.obj-476af0052d730754780904d0f219b674.mesh", "res://.godot/imported/estr_torreta_medio_rojo.obj-476af0052d730754780904d0f219b674.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

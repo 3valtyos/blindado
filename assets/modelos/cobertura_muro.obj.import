@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bn8eeepx5hvmr"
+path="res://.godot/imported/cobertura_muro.obj-0ab5588043b3a798b4bccc0fbac4b283.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cobertura_muro.obj-0ab5588043b3a798b4bccc0fbac4b283.mesh"]
+
+source_file="res://assets/modelos/cobertura_muro.obj"
+dest_files=["res://.godot/imported/cobertura_muro.obj-0ab5588043b3a798b4bccc0fbac4b283.mesh", "res://.godot/imported/cobertura_muro.obj-0ab5588043b3a798b4bccc0fbac4b283.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/bala.gd" id="1"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_bala"]
+size = Vector3(0.16, 0.16, 0.36)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bala"]
+shading_mode = 0
+albedo_color = Color(1, 0.886, 0.486, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_estela"]
+size = Vector3(0.08, 0.08, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_estela"]
+shading_mode = 0
+albedo_color = Color(0.941, 0.478, 0.133, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bala"]
+radius = 0.12
+
+[node name="Bala" type="Area3D"]
+script = ExtResource("1")
+
+[node name="Visual" type="MeshInstance3D" parent="."]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_bala")
+surface_material_override/0 = SubResource("StandardMaterial3D_bala")
+
+[node name="Estela" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0, 0.5)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_estela")
+surface_material_override/0 = SubResource("StandardMaterial3D_estela")
+
+[node name="Colision" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_bala")

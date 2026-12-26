@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c4mm5qju2ntqw"
+path="res://.godot/imported/estr_torreta_explorador_rojo.obj-e1c41260c5ae2b74184a3f63ade2c688.mesh"
+
+[deps]
+
+files=["res://.godot/imported/estr_torreta_explorador_rojo.obj-e1c41260c5ae2b74184a3f63ade2c688.mesh"]
+
+source_file="res://assets/modelos/estr_torreta_explorador_rojo.obj"
+dest_files=["res://.godot/imported/estr_torreta_explorador_rojo.obj-e1c41260c5ae2b74184a3f63ade2c688.mesh", "res://.godot/imported/estr_torreta_explorador_rojo.obj-e1c41260c5ae2b74184a3f63ade2c688.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

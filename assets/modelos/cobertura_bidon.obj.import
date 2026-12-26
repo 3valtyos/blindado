@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://26q6fo6xoim"
+path="res://.godot/imported/cobertura_bidon.obj-85e57f2f96386843b5c5bd2446433acf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cobertura_bidon.obj-85e57f2f96386843b5c5bd2446433acf.mesh"]
+
+source_file="res://assets/modelos/cobertura_bidon.obj"
+dest_files=["res://.godot/imported/cobertura_bidon.obj-85e57f2f96386843b5c5bd2446433acf.mesh", "res://.godot/imported/cobertura_bidon.obj-85e57f2f96386843b5c5bd2446433acf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false
