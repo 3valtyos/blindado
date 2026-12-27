@@ -4,6 +4,8 @@
 
 ![BLINDADO](docs/img/captura.png)
 
+> 📄 **[PROMPT.md](PROMPT.md)**: el juego entero descrito en un solo documento (reglas, cifras, pantallas, arte, bots y código), para entenderlo o rehacerlo desde cero.
+
 Juego de tanques voxel con acabado de pixel art, hecho con **Godot 4.3**.
 
 - **Modo normal**: dos contra dos (tú y un aliado bot contra dos bots).
