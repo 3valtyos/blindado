@@ -1,6 +1,6 @@
 # BLINDADO
 
-**[▶ Juega gratis en itch.io](https://3valtyos.itch.io/blindado)** · [Juega aquí (GitHub Pages)](https://3valtyos.github.io/blindado/) · [Vídeo](https://youtu.be/dhcbTiiBGa4) · [YouTube](https://www.youtube.com/@3valtyos) · [TikTok](https://www.tiktok.com/@3valtyos)
+**[▶ Juega gratis en itch.io](https://3valtyos.itch.io/blindado)** · [Juega aquí (GitHub Pages)](https://3valtyos.github.io/blindado/) · [Vídeo](https://youtu.be/IPEi23qGJ4s) · [YouTube](https://www.youtube.com/@3valtyos) · [TikTok](https://www.tiktok.com/@3valtyos)
 
 ![BLINDADO](docs/img/captura.png)
 
