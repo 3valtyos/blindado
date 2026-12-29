@@ -104,19 +104,22 @@ func _poner_botones(quiero: Array[Dictionary], origen: Vector2, en_fila: bool) -
 func _input(event: InputEvent) -> void:
 	if not visible:
 		return
-	var en_movil := OS.has_feature("mobile")
+	# Los toques reales llegan con su índice en todas partes (también en la
+	# web del móvil). El ratón que Godot simula desde el primer dedo se
+	# ignora aquí: si no, ese dedo contaría dos veces y los demás no.
 	var toque := event as InputEventScreenTouch
 	var arrastre := event as InputEventScreenDrag
 	var raton := event as InputEventMouseButton
 	var raton_mueve := event as InputEventMouseMotion
-	if en_movil and toque != null:
+	var simulado := event.device == InputEvent.DEVICE_ID_EMULATION
+	if toque != null:
 		_tocar(toque.index, _a_vista(toque.position), toque.pressed)
-	elif en_movil and arrastre != null:
+	elif arrastre != null:
 		_arrastrar(arrastre.index, _a_vista(arrastre.position))
-	elif not en_movil and raton != null and raton.button_index == MOUSE_BUTTON_LEFT:
+	elif not simulado and raton != null and raton.button_index == MOUSE_BUTTON_LEFT:
 		if _tocar(RATON, raton.position, raton.pressed):
 			get_viewport().set_input_as_handled()
-	elif not en_movil and raton_mueve != null and _sticks.has(RATON):
+	elif not simulado and raton_mueve != null and _sticks.has(RATON):
 		_arrastrar(RATON, raton_mueve.position)
 
 
