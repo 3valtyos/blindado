@@ -111,21 +111,17 @@ func _input(event: InputEvent) -> void:
 	var arrastre := event as InputEventScreenDrag
 	var raton := event as InputEventMouseButton
 	var raton_mueve := event as InputEventMouseMotion
+	# (Godot ya los entrega en píxeles de la vista de 480 × 270.)
 	var simulado := event.device == InputEvent.DEVICE_ID_EMULATION
 	if toque != null:
-		_tocar(toque.index, _a_vista(toque.position), toque.pressed)
+		_tocar(toque.index, toque.position, toque.pressed)
 	elif arrastre != null:
-		_arrastrar(arrastre.index, _a_vista(arrastre.position))
+		_arrastrar(arrastre.index, arrastre.position)
 	elif not simulado and raton != null and raton.button_index == MOUSE_BUTTON_LEFT:
 		if _tocar(RATON, raton.position, raton.pressed):
 			get_viewport().set_input_as_handled()
 	elif not simulado and raton_mueve != null and _sticks.has(RATON):
 		_arrastrar(RATON, raton_mueve.position)
-
-
-## Del píxel de la ventana al de la vista de 480 × 270.
-func _a_vista(punto: Vector2) -> Vector2:
-	return get_viewport().get_final_transform().affine_inverse() * punto
 
 
 ## Devuelve true si el toque era nuestro (un botón o un joystick).
